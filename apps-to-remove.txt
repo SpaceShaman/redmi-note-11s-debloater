@@ -24,3 +24,6 @@ com.facebook.katana
 com.duokan.phone.remotecontroller
 com.xiaomi.smarthome
 com.miui.android.fashiongallery
+com.lemon.lvoverseas
+com.fugo.wow
+com.google.android.apps.walletnfcrel
