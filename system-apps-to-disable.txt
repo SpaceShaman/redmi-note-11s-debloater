@@ -83,12 +83,10 @@ com.xiaomi.barrage
 com.xiaomi.bluetooth
 com.xiaomi.cameratools
 com.xiaomi.glgm
-com.xiaomi.mipicks
 com.xiaomi.mtb
 com.xiaomi.payment
 com.xiaomi.simactivate.service
 com.xiaomi.trustservice
 com.xiaomi.xmsfkeeper
-de.telekom.tsc
 org.ifaa.aidl.manager
 org.mipay.android.manager
