@@ -91,3 +91,4 @@ com.xiaomi.xmsfkeeper
 org.ifaa.aidl.manager
 org.mipay.android.manager
 com.miui.mediaeditor
+com.xiaomi.mipicks
